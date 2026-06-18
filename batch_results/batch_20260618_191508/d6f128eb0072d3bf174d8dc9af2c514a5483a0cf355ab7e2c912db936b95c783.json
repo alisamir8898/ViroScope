@@ -1,0 +1,13 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\wildfire-test-pe-file.exe",
+  "file_name": "wildfire-test-pe-file.exe",
+  "file_hash": "d6f128eb0072d3bf174d8dc9af2c514a5483a0cf355ab7e2c912db936b95c783",
+  "is_malware": true,
+  "confidence": 0.8,
+  "malware_type": "Trojan",
+  "risk_score": 30,
+  "analysis_method": "ML,Document,Type,Dynamic,VirusTotal",
+  "processing_time": 46.233235120773315,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": 

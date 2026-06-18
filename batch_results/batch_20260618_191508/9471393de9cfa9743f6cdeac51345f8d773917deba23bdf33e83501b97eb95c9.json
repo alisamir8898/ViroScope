@@ -1,0 +1,13 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware2.exe",
+  "file_name": "malware2.exe",
+  "file_hash": "9471393de9cfa9743f6cdeac51345f8d773917deba23bdf33e83501b97eb95c9",
+  "is_malware": true,
+  "confidence": 1.0,
+  "malware_type": "trojan",
+  "risk_score": 100,
+  "analysis_method": "ML,Document,Type,Dynamic,VirusTotal",
+  "processing_time": 142.81602454185486,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": 

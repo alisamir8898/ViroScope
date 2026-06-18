@@ -1,0 +1,80 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\wildfire-test-pe-file.exe",
+  "file_name": "wildfire-test-pe-file.exe",
+  "file_hash": "d6f128eb0072d3bf174d8dc9af2c514a5483a0cf355ab7e2c912db936b95c783",
+  "is_malware": true,
+  "confidence": 0.8,
+  "malware_type": "Trojan",
+  "risk_score": 30,
+  "analysis_method": "ML,Document,Type,VirusTotal",
+  "processing_time": 19.940869092941284,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": true
+    },
+    "document": {
+      "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\wildfire-test-pe-file.exe",
+      "file_type": "PE32 executable (console) Intel 80386, for MS Windows",
+      "mime_type": "application/x-dosexec",
+      "file_hash": "d6f128eb0072d3bf174d8dc9af2c514a5483a0cf355ab7e2c912db936b95c783",
+      "suspicious_indicators": [
+        "Binary contains suspicious string: GetTickCount"
+      ],
+      "extracted_urls": [],
+      "extracted_ips": [],
+      "risk_score": {
+        "score": 30,
+        "risk_level": "Medium"
+      },
+      "has_macros": false,
+      "has_suspicious_objects": true,
+      "embedded_files": []
+    },
+    "malware_type": {
+      "detected_type": "Unknown",
+      "confidence": 0,
+      "file_type": "PE32 executable (console) Intel 80386, for MS Windows",
+      "file_hash": "d6f128eb0072d3bf174d8dc9af2c514a5483a0cf355ab7e2c912db936b95c783",
+      "all_type_scores": {
+        "ransomware": 0.0,
+        "trojan": 0.0,
+        "worm": 0.0,
+        "spyware": 0.0,
+        "virus": 0.1
+      }
+    },
+    "dynamic": {
+      "error": "can only join an iterable"
+    },
+    "virustotal": {
+      "scan_id": "d6f128eb0072d3bf174d8dc9af2c514a5483a0cf355ab7e2c912db936b95c783",
+      "scan_date": 1744515680,
+      "total": 76,
+      "positives": 41,
+      "sha256": "d6f128eb0072d3bf174d8dc9af2c514a5483a0cf355ab7e2c912db936b95c783",
+      "md5": "84d00dd0ac52be43f3a7ac83b91ba512",
+      "permalink": "https://www.virustotal.com/gui/file/d6f128eb0072d3bf174d8dc9af2c514a5483a0cf355ab7e2c912db936b95c783",
+      "scans": {
+        "Microsoft": {
+          "detected": true,
+          "result": "PWS:Win32/Zbot!ml",
+          "version": "1.1.25030.1",
+          "update": "20250413"
+        },
+        "Kaspersky": {
+          "detected": true,
+          "result": "HEUR:Trojan.Win32.Agent.gen",
+          "version": "22.0.1.28",
+          "update": "20250413"
+        },
+        "Bkav": {
+          "detected": true,
+          "result": "W32.AIDetectMalware",
+          "version": "2.0.0.1",
+          "update": "20250412"
+        }
+      },
+      "scan_summary": "Showing 3 of 41 positive detections (total scanned: 76)"
+    }
+  }
+}

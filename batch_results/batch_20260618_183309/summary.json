@@ -1,0 +1,10 @@
+{
+  "total_files": 1,
+  "processed_files": 1,
+  "malware_detected": 0,
+  "clean_files": 1,
+  "processing_time_seconds": 2.7611730098724365,
+  "average_time_per_file": 2.7611730098724365,
+  "results_directory": "batch_results\\batch_20260618_183309",
+  "csv_report": "batch_results\\batch_20260618_183309\\results.csv"
+}

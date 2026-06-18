@@ -1,0 +1,85 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware4.exe",
+  "file_name": "malware4.exe",
+  "file_hash": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+  "is_malware": true,
+  "confidence": 0.5333333333333333,
+  "malware_type": "worm",
+  "risk_score": 39,
+  "analysis_method": "ML,Document,Type,VirusTotal",
+  "processing_time": 53.242889404296875,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": false
+    },
+    "document": {
+      "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware4.exe",
+      "file_type": "PE32+ executable (console) x86-64, for MS Windows",
+      "mime_type": "application/x-dosexec",
+      "file_hash": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+      "suspicious_indicators": [
+        "Binary contains suspicious string: http://",
+        "Binary contains suspicious string: CreateProcess"
+      ],
+      "extracted_urls": [
+        "http://schemas.microsoft.com/SMI/2016/WindowsSettings"
+      ],
+      "extracted_ips": [
+        "6.0.0.0"
+      ],
+      "risk_score": {
+        "score": 39,
+        "risk_level": "Medium"
+      },
+      "has_macros": false,
+      "has_suspicious_objects": true,
+      "embedded_files": []
+    },
+    "malware_type": {
+      "detected_type": "worm",
+      "confidence": 0.5333333333333333,
+      "file_type": "PE32+ executable (console) x86-64, for MS Windows",
+      "file_hash": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+      "all_type_scores": {
+        "ransomware": 0.0,
+        "trojan": 0.0,
+        "worm": 0.5333333333333333,
+        "spyware": 0.36428571428571427,
+        "virus": 0.17142857142857143
+      }
+    },
+    "dynamic": {
+      "error": "can only join an iterable"
+    },
+    "virustotal": {
+      "scan_id": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+      "scan_date": 1781796355,
+      "total": 74,
+      "positives": 3,
+      "sha256": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+      "md5": "173e26e8d147f6961cf3a213db9fc3e7",
+      "permalink": "https://www.virustotal.com/gui/file/7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+      "scans": {
+        "Kaspersky": {
+          "detected": true,
+          "result": "HEUR:Trojan.Win32.Generic",
+          "version": "22.0.1.28",
+          "update": "20260618"
+        },
+        "CrowdStrike": {
+          "detected": true,
+          "result": "win/malicious_confidence_60% (D)",
+          "version": "1.0",
+          "update": "20251219"
+        },
+        "Malwarebytes": {
+          "detected": true,
+          "result": "Trojan.ReverseShell.Python",
+          "version": "3.1.0.239",
+          "update": "20260618"
+        }
+      },
+      "scan_summary": "Showing 3 of 3 positive detections (total scanned: 74)"
+    }
+  }
+}

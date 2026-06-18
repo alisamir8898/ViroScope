@@ -1,0 +1,495 @@
+2026-06-16 15:24:03,722 - Malware-Detector - INFO - ML model loaded successfully
+2026-06-16 15:24:03,735 - Malware-Detector - INFO - Feature extractor loaded successfully
+2026-06-16 15:24:03,736 - Malware-Detector - INFO - Malware type detector loaded successfully
+2026-06-16 15:24:03,764 - Malware-Detector - INFO - Document analyzer loaded successfully
+2026-06-16 15:24:04,406 - VirusTotal-API - WARNING - VirusTotal API key not found. Functionality will be limited.
+2026-06-16 15:24:04,406 - Malware-Detector - WARNING - VirusTotal scanner initialized but API key not configured
+2026-06-16 15:24:04,419 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_fxrfjkgv
+2026-06-16 15:24:04,419 - Malware-Detector - INFO - Dynamic analyzer loaded successfully
+2026-06-16 15:24:04,431 - BatchProcessor - INFO - Loading ML model from: ML_model/malwareclassifier-V2.pkl
+2026-06-16 15:24:04,465 - BatchProcessor - INFO - Loaded ML model analyzer from ML_model/malwareclassifier-V2.pkl
+2026-06-16 15:24:04,465 - BatchProcessor - INFO - Loaded document analyzer
+2026-06-16 15:24:04,465 - BatchProcessor - INFO - Loaded malware type detector
+2026-06-16 15:24:04,465 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_l4cbd3j1
+2026-06-16 15:24:04,465 - BatchProcessor - INFO - Loaded dynamic analyzer
+2026-06-16 15:24:04,465 - BatchProcessor - WARNING - No VirusTotal API key provided. VirusTotal scanning will be skipped.
+2026-06-16 15:24:04,465 - Malware-Detector - INFO - Batch processor loaded successfully
+2026-06-16 15:24:08,025 - ModelExplainer - INFO - Loaded model from ML_model/malwareclassifier-V2.pkl
+2026-06-16 15:24:08,026 - ModelExplainer - INFO - Loaded feature extraction module
+2026-06-16 15:24:08,033 - Malware-Detector - INFO - Model explainer loaded successfully
+2026-06-16 15:24:08,076 - Malware-Detector - ERROR - Error loading realtime monitor: cannot import name 'RealtimeMonitor' from 'realtime_monitor' (C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\realtime_monitor.py)
+2026-06-16 15:24:08,080 - Malware-Detector - INFO - Interview question generator loaded successfully
+2026-06-16 15:24:08,111 - waitress - INFO - Serving on http://0.0.0.0:5000
+2026-06-16 15:24:35,326 - app - ERROR - Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 789, in component_status
+    return render_template('status.html', components=COMPONENTS)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: status.html
+2026-06-18 15:44:49,092 - Malware-Detector - INFO - ML model loaded successfully
+2026-06-18 15:44:49,165 - Malware-Detector - INFO - Feature extractor loaded successfully
+2026-06-18 15:44:49,176 - Malware-Detector - INFO - Malware type detector loaded successfully
+2026-06-18 15:44:49,318 - Malware-Detector - INFO - Document analyzer loaded successfully
+2026-06-18 15:44:50,650 - VirusTotal-API - WARNING - VirusTotal API key not found. Functionality will be limited.
+2026-06-18 15:44:50,650 - Malware-Detector - WARNING - VirusTotal scanner initialized but API key not configured
+2026-06-18 15:44:50,669 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_nu4nwl4f
+2026-06-18 15:44:50,669 - Malware-Detector - INFO - Dynamic analyzer loaded successfully
+2026-06-18 15:44:50,678 - BatchProcessor - INFO - Loading ML model from: ML_model/malwareclassifier-V2.pkl
+2026-06-18 15:44:50,711 - BatchProcessor - INFO - Loaded ML model analyzer from ML_model/malwareclassifier-V2.pkl
+2026-06-18 15:44:50,712 - BatchProcessor - INFO - Loaded document analyzer
+2026-06-18 15:44:50,712 - BatchProcessor - INFO - Loaded malware type detector
+2026-06-18 15:44:50,712 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_k1qs2w1x
+2026-06-18 15:44:50,712 - BatchProcessor - INFO - Loaded dynamic analyzer
+2026-06-18 15:44:50,712 - BatchProcessor - WARNING - No VirusTotal API key provided. VirusTotal scanning will be skipped.
+2026-06-18 15:44:50,712 - Malware-Detector - INFO - Batch processor loaded successfully
+2026-06-18 15:45:15,031 - ModelExplainer - INFO - Loaded model from ML_model/malwareclassifier-V2.pkl
+2026-06-18 15:45:15,031 - ModelExplainer - INFO - Loaded feature extraction module
+2026-06-18 15:45:15,054 - Malware-Detector - INFO - Model explainer loaded successfully
+2026-06-18 15:45:15,376 - Malware-Detector - ERROR - Error loading realtime monitor: cannot import name 'RealtimeMonitor' from 'realtime_monitor' (C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\realtime_monitor.py)
+2026-06-18 15:45:15,394 - Malware-Detector - INFO - Interview question generator loaded successfully
+2026-06-18 15:45:15,614 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-18 15:45:15,614 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 15:45:34,090 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:45:34] "GET / HTTP/1.1" 200 -
+2026-06-18 15:45:34,344 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:45:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-18 15:45:36,614 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:45:36] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2026-06-18 15:45:41,528 - app - ERROR - Exception on /batch [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 441, in batch_analysis
+    return render_template('batch.html')
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: batch.html
+2026-06-18 15:45:41,679 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:45:41] "[35m[1mGET /batch HTTP/1.1[0m" 500 -
+2026-06-18 15:45:47,232 - app - ERROR - Exception on /realtime [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 505, in realtime_monitoring
+    return render_template('realtime.html',
+                          status="not_initialized")
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: realtime.html
+2026-06-18 15:45:47,243 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:45:47] "[35m[1mGET /realtime HTTP/1.1[0m" 500 -
+2026-06-18 15:45:52,349 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:45:52] "GET /interview HTTP/1.1" 200 -
+2026-06-18 15:46:05,511 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:46:05] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:46:18,070 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:46:18] "GET /interview/question HTTP/1.1" 200 -
+2026-06-18 15:46:30,070 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:46:30] "GET /interview/question-set?count=1 HTTP/1.1" 200 -
+2026-06-18 15:46:55,801 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:46:55] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:46:59,664 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:46:59] "POST /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:47:04,879 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:47:04] "GET /interview HTTP/1.1" 200 -
+2026-06-18 15:47:26,393 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:47:26] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:47:32,800 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:47:32] "POST /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:47:52,795 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:47:52] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:47:55,404 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:47:55] "POST /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:48:22,824 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:48:22] "GET /interview HTTP/1.1" 200 -
+2026-06-18 15:48:30,707 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:48:30] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:48:41,094 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:48:41] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:48:43,944 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:48:43] "POST /interview/practice HTTP/1.1" 200 -
+2026-06-18 15:48:53,255 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 15:48:53] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 16:15:54,399 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:15:54] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2026-06-18 16:16:01,620 - app - ERROR - Exception on /batch [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 441, in batch_analysis
+    return render_template('batch.html')
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: batch.html
+2026-06-18 16:16:01,623 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:16:01] "[35m[1mGET /batch HTTP/1.1[0m" 500 -
+2026-06-18 16:16:19,828 - app - ERROR - Exception on /realtime [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 505, in realtime_monitoring
+    return render_template('realtime.html',
+                          status="not_initialized")
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: realtime.html
+2026-06-18 16:16:19,831 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:16:19] "[35m[1mGET /realtime HTTP/1.1[0m" 500 -
+2026-06-18 16:16:50,585 - app - ERROR - Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 789, in component_status
+    return render_template('status.html', components=COMPONENTS)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: status.html
+2026-06-18 16:16:50,587 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:16:50] "[35m[1mGET /status HTTP/1.1[0m" 500 -
+2026-06-18 16:16:55,398 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:16:55] "GET /interview HTTP/1.1" 200 -
+2026-06-18 16:17:22,122 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:17:22] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 16:17:39,250 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:17:39] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2026-06-18 16:24:28,951 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:24:28] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2026-06-18 16:24:34,124 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:24:34] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2026-06-18 16:25:03,127 - app - ERROR - Exception on /batch [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 441, in batch_analysis
+    return render_template('batch.html')
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: batch.html
+2026-06-18 16:25:03,135 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:25:03] "[35m[1mGET /batch HTTP/1.1[0m" 500 -
+2026-06-18 16:25:08,511 - app - ERROR - Exception on /realtime [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 505, in realtime_monitoring
+    return render_template('realtime.html',
+                          status="not_initialized")
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: realtime.html
+2026-06-18 16:25:08,518 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:25:08] "[35m[1mGET /realtime HTTP/1.1[0m" 500 -
+2026-06-18 16:25:21,238 - app - ERROR - Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 789, in component_status
+    return render_template('status.html', components=COMPONENTS)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: status.html
+2026-06-18 16:25:21,247 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:25:21] "[35m[1mGET /status HTTP/1.1[0m" 500 -
+2026-06-18 16:25:25,908 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:25:25] "GET / HTTP/1.1" 200 -
+2026-06-18 16:31:35,920 - app - ERROR - Exception on /realtime [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 505, in realtime_monitoring
+    return render_template('realtime.html',
+                          status="not_initialized")
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: realtime.html
+2026-06-18 16:31:35,927 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:31:35] "[35m[1mGET /realtime HTTP/1.1[0m" 500 -
+2026-06-18 16:31:37,770 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:31:37] "GET / HTTP/1.1" 200 -
+2026-06-18 16:31:58,862 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:31:58] "GET /interview HTTP/1.1" 200 -
+2026-06-18 16:32:20,025 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:32:20] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 16:32:38,734 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:32:38] "POST /interview/practice HTTP/1.1" 200 -
+2026-06-18 16:33:58,286 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:33:58] "GET /interview HTTP/1.1" 200 -
+2026-06-18 16:35:38,162 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:35:38] "GET /interview/practice HTTP/1.1" 200 -
+2026-06-18 16:35:43,492 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:35:43] "GET / HTTP/1.1" 200 -
+2026-06-18 16:36:09,807 - app - ERROR - Exception on /status [GET]
+Traceback (most recent call last):
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\app.py", line 789, in component_status
+    return render_template('status.html', components=COMPONENTS)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 149, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 65, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MRX\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\templating.py", line 99, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: status.html
+2026-06-18 16:36:09,812 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:36:09] "[35m[1mGET /status HTTP/1.1[0m" 500 -
+2026-06-18 16:36:31,394 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:36:31] "GET /api/status HTTP/1.1" 200 -
+2026-06-18 16:36:51,055 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 16:36:51] "GET /interview/question?difficulty=beginner HTTP/1.1" 200 -
+2026-06-18 18:45:15,072 - Malware-Detector - INFO - ML model loaded successfully
+2026-06-18 18:45:15,092 - Malware-Detector - INFO - Feature extractor loaded successfully
+2026-06-18 18:45:15,094 - Malware-Detector - INFO - Malware type detector loaded successfully
+2026-06-18 18:45:15,114 - Malware-Detector - INFO - Document analyzer loaded successfully
+2026-06-18 18:45:16,020 - Malware-Detector - INFO - VirusTotal scanner loaded successfully
+2026-06-18 18:45:16,022 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_3a5l2syn
+2026-06-18 18:45:16,022 - Malware-Detector - INFO - Dynamic analyzer loaded successfully
+2026-06-18 18:45:16,023 - BatchProcessor - INFO - Loading ML model from: ML_model/malwareclassifier-V2.pkl
+2026-06-18 18:45:16,065 - BatchProcessor - INFO - Loaded ML model analyzer from ML_model/malwareclassifier-V2.pkl
+2026-06-18 18:45:16,065 - BatchProcessor - INFO - Loaded document analyzer
+2026-06-18 18:45:16,065 - BatchProcessor - INFO - Loaded malware type detector
+2026-06-18 18:45:16,066 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_bmif7lxa
+2026-06-18 18:45:16,066 - BatchProcessor - INFO - Loaded dynamic analyzer
+2026-06-18 18:45:16,066 - BatchProcessor - INFO - Loaded VirusTotal scanner with provided API key
+2026-06-18 18:45:16,066 - Malware-Detector - INFO - Batch processor loaded successfully
+2026-06-18 18:45:20,197 - ModelExplainer - INFO - Loaded model from ML_model/malwareclassifier-V2.pkl
+2026-06-18 18:45:20,198 - ModelExplainer - INFO - Loaded feature extraction module
+2026-06-18 18:45:20,213 - Malware-Detector - INFO - Model explainer loaded successfully
+2026-06-18 18:45:20,310 - Malware-Detector - ERROR - Error loading realtime monitor: cannot import name 'RealtimeMonitor' from 'realtime_monitor' (c:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\realtime_monitor.py)
+2026-06-18 18:45:20,312 - Malware-Detector - INFO - Interview question generator loaded successfully
+2026-06-18 18:45:20,363 - waitress - INFO - Serving on http://0.0.0.0:5000
+2026-06-18 20:07:05,715 - Malware-Detector - INFO - ML model loaded successfully
+2026-06-18 20:07:05,778 - Malware-Detector - INFO - Feature extractor loaded successfully
+2026-06-18 20:07:05,790 - Malware-Detector - INFO - Malware type detector loaded successfully
+2026-06-18 20:07:05,867 - Malware-Detector - INFO - Document analyzer loaded successfully
+2026-06-18 20:07:06,906 - Malware-Detector - INFO - VirusTotal scanner loaded successfully
+2026-06-18 20:07:06,919 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_9iinu4px
+2026-06-18 20:07:06,919 - Malware-Detector - INFO - Dynamic analyzer loaded successfully
+2026-06-18 20:07:06,940 - BatchProcessor - INFO - Loading ML model from: ML_model/malwareclassifier-V2.pkl
+2026-06-18 20:07:06,970 - BatchProcessor - INFO - Loaded ML model analyzer from ML_model/malwareclassifier-V2.pkl
+2026-06-18 20:07:06,970 - BatchProcessor - INFO - Loaded document analyzer
+2026-06-18 20:07:06,970 - BatchProcessor - INFO - Loaded malware type detector
+2026-06-18 20:07:06,970 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_18uklb47
+2026-06-18 20:07:06,970 - BatchProcessor - INFO - Loaded dynamic analyzer
+2026-06-18 20:07:06,970 - BatchProcessor - INFO - Loaded VirusTotal scanner with provided API key
+2026-06-18 20:07:06,971 - Malware-Detector - INFO - Batch processor loaded successfully
+2026-06-18 20:07:14,037 - ModelExplainer - INFO - Loaded model from ML_model/malwareclassifier-V2.pkl
+2026-06-18 20:07:14,038 - ModelExplainer - INFO - Loaded feature extraction module
+2026-06-18 20:07:14,043 - Malware-Detector - INFO - Model explainer loaded successfully
+2026-06-18 20:07:14,140 - Malware-Detector - ERROR - Error loading realtime monitor: cannot import name 'RealtimeMonitor' from 'realtime_monitor' (C:\Users\MRX\OneDrive\Desktop\CEREBUS-AI-CyberShield-main\realtime_monitor.py)
+2026-06-18 20:07:14,147 - Malware-Detector - INFO - Interview question generator loaded successfully
+2026-06-18 20:07:15,609 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.2:5000
+2026-06-18 20:07:15,609 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 20:07:18,379 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:07:18] "GET / HTTP/1.1" 200 -
+2026-06-18 20:07:21,214 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:07:21] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -

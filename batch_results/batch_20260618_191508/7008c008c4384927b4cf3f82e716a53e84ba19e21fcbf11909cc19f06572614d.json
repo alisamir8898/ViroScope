@@ -1,0 +1,13 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware4.exe",
+  "file_name": "malware4.exe",
+  "file_hash": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+  "is_malware": true,
+  "confidence": 1.0,
+  "malware_type": "ransomware",
+  "risk_score": 100,
+  "analysis_method": "ML,Document,Type,Dynamic,VirusTotal",
+  "processing_time": 59.096441984176636,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": 

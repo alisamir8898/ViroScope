@@ -1,0 +1,159 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware1.exe",
+  "file_name": "malware1.exe",
+  "file_hash": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+  "is_malware": true,
+  "confidence": 1.0,
+  "malware_type": "Trojan",
+  "risk_score": 100,
+  "analysis_method": "ML,Document,Type,Dynamic,VirusTotal",
+  "processing_time": 23.440917015075684,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": false
+    },
+    "document": {
+      "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware1.exe",
+      "file_type": "PE32+ executable (console) x86-64, for MS Windows",
+      "mime_type": "application/x-dosexec",
+      "file_hash": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "suspicious_indicators": [
+        "Binary contains suspicious string: http://",
+        "Binary contains suspicious string: CreateProcess"
+      ],
+      "extracted_urls": [
+        "http://schemas.microsoft.com/SMI/2016/WindowsSettings"
+      ],
+      "extracted_ips": [
+        "6.0.0.0"
+      ],
+      "risk_score": {
+        "score": 39,
+        "risk_level": "Medium"
+      },
+      "has_macros": false,
+      "has_suspicious_objects": true,
+      "embedded_files": []
+    },
+    "malware_type": {
+      "detected_type": "worm",
+      "confidence": 0.5333333333333333,
+      "file_type": "PE32+ executable (console) x86-64, for MS Windows",
+      "file_hash": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "all_type_scores": {
+        "ransomware": 0.0,
+        "trojan": 0.0,
+        "worm": 0.5333333333333333,
+        "spyware": 0.36428571428571427,
+        "virus": 0.17142857142857143
+      }
+    },
+    "dynamic": {
+      "file_hash": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware1.exe",
+      "processes": [
+        {
+          "name": "CalculatorApp.exe",
+          "pid": 1452,
+          "path": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsCalculator_11.2508.4.0_x64__8wekyb3d8bbwe\\CalculatorApp.exe"
+        },
+        {
+          "name": "malware3.exe",
+          "pid": 9708,
+          "path": "C:\\Users\\MRX\\OneDrive\\Desktop\\CEREBUS-AI-CyberShield-main\\test_samples\\malware3.exe"
+        },
+        {
+          "name": "malware4.exe",
+          "pid": 10168,
+          "path": "C:\\Users\\MRX\\OneDrive\\Desktop\\CEREBUS-AI-CyberShield-main\\test_samples\\malware4.exe"
+        },
+        {
+          "name": "malware4.exe",
+          "pid": 19316,
+          "path": "C:\\Users\\MRX\\OneDrive\\Desktop\\CEREBUS-AI-CyberShield-main\\test_samples\\malware4.exe"
+        },
+        {
+          "name": "Notepad.exe",
+          "pid": 20888,
+          "path": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsNotepad_11.2512.29.0_x64__8wekyb3d8bbwe\\Notepad\\Notepad.exe",
+          "has_args": true
+        },
+        {
+          "name": "malware3.exe",
+          "pid": 21808,
+          "path": "C:\\Users\\MRX\\OneDrive\\Desktop\\CEREBUS-AI-CyberShield-main\\test_samples\\malware3.exe"
+        }
+      ],
+      "process_count": 6,
+      "file_changes": {
+        "created": 22,
+        "modified": 12,
+        "deleted": 0
+      },
+      "connection_count": 0,
+      "behavioral_indicators": [
+        "Spawned 6 child processes during execution",
+        "Multiple process creation detected",
+        "Created suspicious process: calculatorapp.exe",
+        "Created suspicious process: notepad.exe",
+        "Created multiple files in a short period",
+        "Created executable file: libcrypto-3.dll",
+        "Created executable file: python313.dll",
+        "Created executable file: VCRUNTIME140.dll",
+        "Created executable file: libcrypto-3.dll",
+        "Created executable file: python313.dll",
+        "Created executable file: VCRUNTIME140.dll"
+      ],
+      "malware_type_indicators": {
+        "likely_type": "trojan",
+        "type_scores": {
+          "ransomware": 0,
+          "trojan": 4,
+          "worm": 2,
+          "spyware": 0,
+          "virus": 2
+        }
+      },
+      "execution": {
+        "executed": true,
+        "execution_time": 1.0426983833312988,
+        "exit_code": 0,
+        "terminated": false
+      },
+      "risk_score": {
+        "score": 100,
+        "risk_level": "High"
+      }
+    },
+    "virustotal": {
+      "scan_id": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "scan_date": 1781799376,
+      "total": 74,
+      "positives": 4,
+      "sha256": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "md5": "5442741880f9d0e0bed681c23dc97a2f",
+      "permalink": "https://www.virustotal.com/gui/file/4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "scans": {
+        "Kaspersky": {
+          "detected": true,
+          "result": "HEUR:Trojan.Win32.Generic",
+          "version": "22.0.1.28",
+          "update": "20260618"
+        },
+        "CrowdStrike": {
+          "detected": true,
+          "result": "win/malicious_confidence_70% (D)",
+          "version": "1.0",
+          "update": "20251219"
+        },
+        "Skyhigh": {
+          "detected": true,
+          "result": "BehavesLike.Win64.Dropper.vc",
+          "version": "v2021.2.0+4045",
+          "update": "20260618"
+        }
+      },
+      "scan_summary": "Showing 3 of 4 positive detections (total scanned: 74)"
+    }
+  }
+}

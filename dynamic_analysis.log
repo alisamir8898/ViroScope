@@ -1,0 +1,67 @@
+2026-06-16 14:56:17,249 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_1k_4xnyt
+2026-06-16 14:56:31,503 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_6ivvrb_3
+2026-06-16 14:56:52,422 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_7epe_7y_
+2026-06-16 14:57:00,830 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_ttv80g3w
+2026-06-16 14:57:18,059 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_tt9poqhh
+2026-06-16 14:57:26,048 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_bbqvzxyf
+2026-06-16 14:58:05,356 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_t7f31r8f
+2026-06-16 14:59:13,927 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_gjpealjz
+2026-06-16 15:00:34,096 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_nar9tnfd
+2026-06-16 15:00:44,912 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_b9py1zpr
+2026-06-16 15:00:44,955 - DynamicAnalysis - INFO - Executing file: Hello.exe
+2026-06-16 15:12:41,926 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_8jjet_wu
+2026-06-16 15:12:50,067 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_b5vftqng
+2026-06-16 15:13:24,044 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_572ci9gz
+2026-06-16 15:13:37,473 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_abc_8tq8
+2026-06-16 15:13:45,317 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_s5mq53ws
+2026-06-16 15:13:49,662 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_mibinph9
+2026-06-16 15:16:17,825 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_suc_7q3x
+2026-06-16 15:17:22,360 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_tjfuxbrz
+2026-06-16 15:17:57,437 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_q69n223n
+2026-06-16 15:22:54,374 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_m6a4l_ou
+2026-06-16 15:23:18,341 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_z459vhu4
+2026-06-16 18:09:30,910 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_8v28w38y
+2026-06-16 18:09:31,027 - DynamicAnalysis - INFO - Executing file: Hello.exe
+2026-06-18 16:45:13,089 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_fpey3qkj
+2026-06-18 16:45:13,377 - DynamicAnalysis - INFO - Executing file: Hello.exe
+2026-06-18 17:36:56,677 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_r_m75qj0
+2026-06-18 17:36:56,824 - DynamicAnalysis - INFO - Executing file: malware1.exe
+2026-06-18 17:45:34,236 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_evjiyisn
+2026-06-18 17:45:34,382 - DynamicAnalysis - INFO - Executing file: malware1.exe
+2026-06-18 17:53:30,176 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_o0nsndpa
+2026-06-18 17:53:30,322 - DynamicAnalysis - INFO - Executing file: malware2.exe
+2026-06-18 18:01:33,451 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_7bs4syzl
+2026-06-18 18:01:33,572 - DynamicAnalysis - INFO - Executing file: malware2.exe
+2026-06-18 18:01:43,338 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_vjweupxz
+2026-06-18 18:01:47,324 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_68h94icc
+2026-06-18 18:01:47,477 - DynamicAnalysis - INFO - Executing file: malware2.exe
+2026-06-18 18:05:02,842 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_dbdx0ei3
+2026-06-18 18:05:02,963 - DynamicAnalysis - INFO - Executing file: malware3.exe
+2026-06-18 18:05:03,647 - DynamicAnalysis - INFO - Monitoring new child process: 11808
+2026-06-18 18:05:04,163 - DynamicAnalysis - INFO - Monitoring new child process: 15292
+2026-06-18 18:05:20,096 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_ua1dvvyn
+2026-06-18 18:05:20,227 - DynamicAnalysis - INFO - Executing file: malware3.exe
+2026-06-18 18:05:20,762 - DynamicAnalysis - INFO - Monitoring new child process: 22460
+2026-06-18 18:13:55,829 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_8gth54pr
+2026-06-18 18:13:55,960 - DynamicAnalysis - INFO - Executing file: malware3.exe
+2026-06-18 18:13:56,486 - DynamicAnalysis - INFO - Monitoring new child process: 20348
+2026-06-18 18:13:56,995 - DynamicAnalysis - INFO - Monitoring new child process: 24828
+2026-06-18 18:13:57,005 - DynamicAnalysis - INFO - Monitoring new child process: 23040
+2026-06-18 18:14:44,270 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_kbqjv75y
+2026-06-18 18:14:44,397 - DynamicAnalysis - INFO - Executing file: Hello.exe
+2026-06-18 18:15:07,643 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_zi2v_dtp
+2026-06-18 18:15:07,791 - DynamicAnalysis - INFO - Executing file: Malware1.exe
+2026-06-18 18:15:19,546 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_dl01ldiy
+2026-06-18 18:15:19,696 - DynamicAnalysis - INFO - Executing file: Malware2.exe
+2026-06-18 18:15:28,215 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_lft7swod
+2026-06-18 18:15:28,364 - DynamicAnalysis - INFO - Executing file: malware3.exe
+2026-06-18 18:15:28,893 - DynamicAnalysis - INFO - Monitoring new child process: 12012
+2026-06-18 18:15:29,414 - DynamicAnalysis - INFO - Monitoring new child process: 22224
+2026-06-18 18:15:29,414 - DynamicAnalysis - INFO - Monitoring new child process: 2920
+2026-06-18 18:15:57,918 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_ox2_0bs0
+2026-06-18 18:15:58,068 - DynamicAnalysis - INFO - Executing file: malware3.exe
+2026-06-18 18:15:58,592 - DynamicAnalysis - INFO - Monitoring new child process: 14608
+2026-06-18 18:15:59,120 - DynamicAnalysis - INFO - Monitoring new child process: 10476
+2026-06-18 18:21:31,898 - DynamicAnalysis - INFO - Created temporary directory: C:\Users\MRX\AppData\Local\Temp\dynamic_analysis_vlj269om
+2026-06-18 18:21:32,081 - DynamicAnalysis - INFO - Executing file: malware4.exe
+2026-06-18 18:21:32,892 - DynamicAnalysis - INFO - Monitoring new child process: 24796

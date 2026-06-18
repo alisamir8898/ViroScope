@@ -1,0 +1,87 @@
+{
+  "file_path": "malware4.exe",
+  "file_name": "malware4.exe",
+  "file_hash": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+  "is_malware": true,
+  "confidence": 0.5333333333333333,
+  "malware_type": "worm",
+  "risk_score": 39,
+  "analysis_method": "ML,Document,Type,Dynamic",
+  "processing_time": 16.097716569900513,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": "False"
+    },
+    "document": {
+      "file_path": "malware4.exe",
+      "file_type": "Unknown",
+      "mime_type": "application/octet-stream",
+      "file_hash": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+      "suspicious_indicators": [
+        "Binary contains suspicious string: http://",
+        "Binary contains suspicious string: CreateProcess"
+      ],
+      "extracted_urls": [
+        "http://schemas.microsoft.com/SMI/2016/WindowsSettings"
+      ],
+      "extracted_ips": [
+        "6.0.0.0"
+      ],
+      "risk_score": {
+        "score": 39,
+        "risk_level": "Medium"
+      },
+      "has_macros": false,
+      "has_suspicious_objects": true,
+      "embedded_files": []
+    },
+    "malware_type": {
+      "detected_type": "worm",
+      "confidence": 0.5333333333333333,
+      "file_type": "Unknown",
+      "file_hash": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+      "all_type_scores": {
+        "ransomware": 0.0,
+        "trojan": 0.0,
+        "worm": 0.5333333333333333,
+        "spyware": 0.36428571428571427,
+        "virus": 0.17142857142857143
+      }
+    },
+    "dynamic": {
+      "file_hash": "7008c008c4384927b4cf3f82e716a53e84ba19e21fcbf11909cc19f06572614d",
+      "file_path": "malware4.exe",
+      "processes": [],
+      "process_count": 0,
+      "file_changes": {
+        "created": 0,
+        "modified": 12,
+        "deleted": 0
+      },
+      "connection_count": 0,
+      "behavioral_indicators": [
+        "Application output contains ransomware indicators (encrypt/ransom)"
+      ],
+      "malware_type_indicators": {
+        "likely_type": "ransomware",
+        "type_scores": {
+          "ransomware": 4,
+          "trojan": 0,
+          "worm": 0,
+          "spyware": 0,
+          "virus": 0
+        }
+      },
+      "execution": {
+        "executed": true,
+        "execution_time": 6.696144342422485,
+        "exit_code": 0,
+        "terminated": false
+      },
+      "risk_score": {
+        "score": 15,
+        "risk_level": "Low"
+      }
+    }
+  }
+}

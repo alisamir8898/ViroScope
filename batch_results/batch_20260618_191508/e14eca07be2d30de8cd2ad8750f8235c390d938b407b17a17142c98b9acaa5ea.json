@@ -1,0 +1,13 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware3.exe",
+  "file_name": "malware3.exe",
+  "file_hash": "e14eca07be2d30de8cd2ad8750f8235c390d938b407b17a17142c98b9acaa5ea",
+  "is_malware": true,
+  "confidence": 0.5333333333333333,
+  "malware_type": "worm",
+  "risk_score": 39,
+  "analysis_method": "ML,Document,Type,Dynamic,VirusTotal",
+  "processing_time": 150.7207064628601,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": 

@@ -1,0 +1,10 @@
+File,Hash,Is Malware,Confidence,Malware Type,Risk Score,Analysis Method,Processing Time
+attention.pdf,d87d482d5ae7960e...,True,0.30,Generic,30,"Document,Type,VirusTotal",5.06s
+Hello.exe,94e8c97dd2313778...,False,0.00,Clean,0,"ML,Document,Type,Dynamic,VirusTotal",44.20s
+wildfire-test-pe-file.exe,d6f128eb0072d3bf...,True,0.80,Trojan,30,"ML,Document,Type,Dynamic,VirusTotal",44.20s
+node.exe,0adb9c625c0751cc...,False,0.00,Clean,0,"ML,Document,Type,Dynamic,VirusTotal",44.36s
+circularlist.exe,9e1be4f020c7fc28...,False,0.00,Clean,0,"ML,Document,Type,Dynamic,VirusTotal",44.53s
+malware2.exe,9471393de9cfa974...,True,0.53,worm,39,"ML,Document,Type,VirusTotal",48.99s
+malware1.exe,4541e3c94d26c423...,True,0.53,Trojan,39,"ML,Document,Type,VirusTotal",49.16s
+malware4.exe,7008c008c4384927...,True,0.53,worm,39,"ML,Document,Type,VirusTotal",53.24s
+malware3.exe,e14eca07be2d30de...,True,0.53,Trojan,39,"ML,Document,Type,VirusTotal",56.67s

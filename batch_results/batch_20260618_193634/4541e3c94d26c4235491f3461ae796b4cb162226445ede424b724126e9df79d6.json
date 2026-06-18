@@ -1,0 +1,85 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware1.exe",
+  "file_name": "malware1.exe",
+  "file_hash": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+  "is_malware": true,
+  "confidence": 0.5333333333333333,
+  "malware_type": "Trojan",
+  "risk_score": 39,
+  "analysis_method": "ML,Document,Type,VirusTotal",
+  "processing_time": 49.15557932853699,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": false
+    },
+    "document": {
+      "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware1.exe",
+      "file_type": "PE32+ executable (console) x86-64, for MS Windows",
+      "mime_type": "application/x-dosexec",
+      "file_hash": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "suspicious_indicators": [
+        "Binary contains suspicious string: http://",
+        "Binary contains suspicious string: CreateProcess"
+      ],
+      "extracted_urls": [
+        "http://schemas.microsoft.com/SMI/2016/WindowsSettings"
+      ],
+      "extracted_ips": [
+        "6.0.0.0"
+      ],
+      "risk_score": {
+        "score": 39,
+        "risk_level": "Medium"
+      },
+      "has_macros": false,
+      "has_suspicious_objects": true,
+      "embedded_files": []
+    },
+    "malware_type": {
+      "detected_type": "worm",
+      "confidence": 0.5333333333333333,
+      "file_type": "PE32+ executable (console) x86-64, for MS Windows",
+      "file_hash": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "all_type_scores": {
+        "ransomware": 0.0,
+        "trojan": 0.0,
+        "worm": 0.5333333333333333,
+        "spyware": 0.36428571428571427,
+        "virus": 0.17142857142857143
+      }
+    },
+    "dynamic": {
+      "error": "can only join an iterable"
+    },
+    "virustotal": {
+      "scan_id": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "scan_date": 1781799376,
+      "total": 74,
+      "positives": 4,
+      "sha256": "4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "md5": "5442741880f9d0e0bed681c23dc97a2f",
+      "permalink": "https://www.virustotal.com/gui/file/4541e3c94d26c4235491f3461ae796b4cb162226445ede424b724126e9df79d6",
+      "scans": {
+        "Kaspersky": {
+          "detected": true,
+          "result": "HEUR:Trojan.Win32.Generic",
+          "version": "22.0.1.28",
+          "update": "20260618"
+        },
+        "CrowdStrike": {
+          "detected": true,
+          "result": "win/malicious_confidence_70% (D)",
+          "version": "1.0",
+          "update": "20251219"
+        },
+        "Skyhigh": {
+          "detected": true,
+          "result": "BehavesLike.Win64.Dropper.vc",
+          "version": "v2021.2.0+4045",
+          "update": "20260618"
+        }
+      },
+      "scan_summary": "Showing 3 of 4 positive detections (total scanned: 74)"
+    }
+  }
+}

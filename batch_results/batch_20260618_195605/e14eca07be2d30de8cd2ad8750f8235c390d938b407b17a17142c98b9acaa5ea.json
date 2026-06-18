@@ -1,0 +1,117 @@
+{
+  "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware3.exe",
+  "file_name": "malware3.exe",
+  "file_hash": "e14eca07be2d30de8cd2ad8750f8235c390d938b407b17a17142c98b9acaa5ea",
+  "is_malware": true,
+  "confidence": 0.5333333333333333,
+  "malware_type": "Trojan",
+  "risk_score": 39,
+  "analysis_method": "ML,Document,Type,Dynamic,VirusTotal",
+  "processing_time": 32.72314429283142,
+  "detailed_results": {
+    "ml_model": {
+      "is_malware": false
+    },
+    "document": {
+      "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware3.exe",
+      "file_type": "PE32+ executable (console) x86-64, for MS Windows",
+      "mime_type": "application/x-dosexec",
+      "file_hash": "e14eca07be2d30de8cd2ad8750f8235c390d938b407b17a17142c98b9acaa5ea",
+      "suspicious_indicators": [
+        "Binary contains suspicious string: http://",
+        "Binary contains suspicious string: CreateProcess"
+      ],
+      "extracted_urls": [
+        "http://schemas.microsoft.com/SMI/2016/WindowsSettings"
+      ],
+      "extracted_ips": [
+        "6.0.0.0"
+      ],
+      "risk_score": {
+        "score": 39,
+        "risk_level": "Medium"
+      },
+      "has_macros": false,
+      "has_suspicious_objects": true,
+      "embedded_files": []
+    },
+    "malware_type": {
+      "detected_type": "worm",
+      "confidence": 0.5333333333333333,
+      "file_type": "PE32+ executable (console) x86-64, for MS Windows",
+      "file_hash": "e14eca07be2d30de8cd2ad8750f8235c390d938b407b17a17142c98b9acaa5ea",
+      "all_type_scores": {
+        "ransomware": 0.0,
+        "trojan": 0.0,
+        "worm": 0.5333333333333333,
+        "spyware": 0.36428571428571427,
+        "virus": 0.17142857142857143
+      }
+    },
+    "dynamic": {
+      "file_hash": "e14eca07be2d30de8cd2ad8750f8235c390d938b407b17a17142c98b9acaa5ea",
+      "file_path": "C:\\\\Users\\\\MRX\\OneDrive\\\\Desktop\\\\CEREBUS-AI-CyberShield-main\\\\test_samples\\malware3.exe",
+      "processes": [],
+      "process_count": 0,
+      "file_changes": {
+        "created": 0,
+        "modified": 12,
+        "deleted": 0
+      },
+      "connection_count": 0,
+      "behavioral_indicators": [
+        "Triggered custom sandbox behavior testing pattern"
+      ],
+      "malware_type_indicators": {
+        "likely_type": "Unknown",
+        "type_scores": {
+          "ransomware": 0,
+          "trojan": 0,
+          "worm": 0,
+          "spyware": 0,
+          "virus": 0
+        }
+      },
+      "execution": {
+        "executed": true,
+        "execution_time": 10.100523471832275,
+        "exit_code": 0,
+        "terminated": false
+      },
+      "risk_score": {
+        "score": 15,
+        "risk_level": "Low"
+      }
+    },
+    "virustotal": {
+      "scan_id": "e14eca07be2d30de8cd2ad8750f8235c390d938b407b17a17142c98b9acaa5ea",
+      "scan_date": 1781799397,
+      "total": 74,
+      "positives": 4,
+      "sha256": "e14eca07be2d30de8cd2ad8750f8235c390d938b407b17a17142c98b9acaa5ea",
+      "md5": "bd5f759c78401b3ca7d1978d358f31c7",
+      "permalink": "https://www.virustotal.com/gui/file/e14eca07be2d30de8cd2ad8750f8235c390d938b407b17a17142c98b9acaa5ea",
+      "scans": {
+        "Kaspersky": {
+          "detected": true,
+          "result": "HEUR:Trojan.Python.Pytr.bc",
+          "version": "22.0.1.28",
+          "update": "20260618"
+        },
+        "Skyhigh": {
+          "detected": true,
+          "result": "BehavesLike.Win64.Dropper.vc",
+          "version": "v2021.2.0+4045",
+          "update": "20260618"
+        },
+        "APEX": {
+          "detected": true,
+          "result": "Malicious",
+          "version": "6.789",
+          "update": "20260616"
+        }
+      },
+      "scan_summary": "Showing 3 of 4 positive detections (total scanned: 74)"
+    }
+  }
+}
